@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "(?i)^(README\.md|database\.sql|serve-public\.ps1|stop-public\.ps1|router\.php|composer\.json|composer\.lock)$">
+  Require all denied
+</FilesMatch>
