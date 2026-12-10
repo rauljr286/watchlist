@@ -136,3 +136,5 @@ watchlist/
 - **Demo account missing** — open `http://localhost/watchlist/seed.php` again.
 - **404 or blank page** — confirm Apache is running and the project is inside `C:\laragon\www\watchlist`.
 - **Styles missing** — the app must be opened through Apache, not as a `file://` URL.
+
+Test update.
